@@ -8,8 +8,11 @@ import { Toaster } from "sonner";
 
 export const metadata: Metadata = {
   title: {
-    default: "Zero Store",
+    default: "Next Buy Prime",
     template: "%s | Zero Store",
+  },
+  icons:{
+    icon:'/favicon.ico'
   }
 };
 
